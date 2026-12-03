@@ -6,8 +6,7 @@
 <p align="center">
   <a href="https://pje-portfolio-v5.vercel.app/">Portfolio</a> •
   <a href="mailto:pjesteves15@gmail.com">Email</a> •
-  <a href="https://github.com/Nyanta2598">GitHub</a> •
-  <a href="https://www.linkedin.com/">LinkedIn</a>
+  <a href="https://github.com/Nyanta2598">GitHub</a>
 </p>
 
 ---
