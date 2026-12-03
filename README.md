@@ -60,7 +60,7 @@ My current interests include:
 
 Take a look at my repositories for current experiments, application development, and project work.
 
-- **[TESDA-TRACK](https://github.com/monqzxc/TESDA-TRACK)** — an ongoing project exploring training and assessment center recommendations, with a geospatial interface.
+- **[TESDA-TRACK](https://tesda-track.vercel.app)** — an ongoing project exploring training and assessment center recommendations, with a geospatial interface.
 
 ### Connect with me
 
