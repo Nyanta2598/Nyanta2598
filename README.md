@@ -41,7 +41,6 @@ An ongoing project exploring training and assessment center recommendations thro
 - **Portfolio:** [pje-portfolio-v5.vercel.app](https://pje-portfolio-v5.vercel.app/)
 - **Email:** [pjesteves15@gmail.com](mailto:pjesteves15@gmail.com)
 - **GitHub:** [@Nyanta2598](https://github.com/Nyanta2598)
-- **Twitter/X:** [@pjesteves15](https://twitter.com/pjesteves15)
 
 ## GitHub activity
 
