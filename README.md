@@ -72,9 +72,12 @@ Take a look at my repositories for current experiments, application development,
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nyanta2598&show_icons=true&hide_border=true&theme=transparent" alt="Prince's GitHub stats" />
+  <img src="https://raw.githubusercontent.com/Nyanta2598/Nyanta2598/main/profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub profile summary" />
   <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nyanta2598&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+  <img src="https://raw.githubusercontent.com/Nyanta2598/Nyanta2598/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top languages by repository" />
+  <img src="https://raw.githubusercontent.com/Nyanta2598/Nyanta2598/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top languages by commits" />
+  <br />
+  <img src="https://raw.githubusercontent.com/Nyanta2598/Nyanta2598/main/profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub statistics" />
 </p>
 
 <p align="center"><i>Always learning. Always building.</i></p>
